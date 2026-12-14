@@ -1,0 +1,45 @@
+# Unreal Engine generated directories
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# IDE and project files
+.vs/
+.vscode/
+.idea/
+*.VC.db
+*.opensdf
+*.opendb
+*.sdf
+*.sln
+*.suo
+*.xcworkspace
+*.xcodeproj
+.vsconfig
+
+# Compiled binaries and debug symbols
+*.exe
+*.dll
+*.so
+*.dylib
+*.lib
+*.pdb
+*.obj
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Third-party Fab / Marketplace / Megascans asset packs (excluded for licensing)
+Content/Fab/
+Content/JayantChakradhariAssets_Free_Stylized_Lava_Rock/
+Content/LavaMat/
+Content/Magma_Material/
+Content/Marble_Materials_4K/
+Content/NeonParallax/
+Content/RockEnv_Pack/
+Content/SciFi_Props/
+
